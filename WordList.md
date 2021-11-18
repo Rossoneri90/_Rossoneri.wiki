@@ -1,5 +1,42 @@
 Welcome to the _Rossoneri wiki!
 
+Lösenordspromter ger ingen visuell feedback i Linuxterminalen. 
+
+Det är viktigt med stora och små bokstäver i Linux (Casesensitive).
+
+ctrl a, hoopa till början av kommandoraden.
+ctrl e, hoppa till slutet av kommandoraden.
+xtrl w, tar bort ordet före markören.
+ctrl x, avslutar programmet.
+ctrl c, avbryter kommandot
+
+Använda pilar för att orientera sig. 
+cd .. Går tillbaka en map 
+Nano är en text redigerare.
+Vi kan navigera i bash på olika sätt. 
+Med pilltangenterna, uppåtpill ger oss det förra kommandot vi skrev, 
+/ = Söka i manualen
+GNU
+^ = Circumflex
+Flaggor = Instruktioner för kommandot. 
+mv = move
+ls = list
+cd = change directory, 
+- man = Manual
+pwd = Print working directory
+:q! avskuta programmet
+mkdir "mappnamn" = Ny mapp
+drwxr = Anger att det en mapp
+apt = kommando för installera externa packs. 
+clear = Ta bort hela fönstret.
+; = Spearerar kommandon
+| = 
+Används docker till API 
+
+Powershell 
+
+Vad är GUI
+
 ● Systematisk programutveckling
 ● BDD (Behaviour Driven Development):
 
