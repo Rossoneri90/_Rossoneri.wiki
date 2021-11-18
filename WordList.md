@@ -31,11 +31,12 @@ apt = kommando för installera externa packs.
 clear = Ta bort hela fönstret.
 ; = Spearerar kommandon
 | = 
-Används docker till API 
 
-Powershell 
-
+Powershell
+ 
+Vad är UI
 Vad är GUI
+Vad är CLI
 
 ● Systematisk programutveckling
 ● BDD (Behaviour Driven Development):
