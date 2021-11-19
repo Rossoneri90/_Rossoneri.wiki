@@ -41,7 +41,7 @@ Datorer och kyla.
 RAID = Speglar en hårddisk till andra. 
 
 codealong - youtube. 
-
+The Clean Code
 
 Powershell
  
