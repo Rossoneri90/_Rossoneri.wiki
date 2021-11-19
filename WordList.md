@@ -10,6 +10,8 @@ xtrl w, tar bort ordet före markören.
 ctrl x, avslutar programmet.
 ctrl c, avbryter kommandot
 
+Startade ett nytt fotbollslag. 
+
 Använda pilar för att orientera sig. 
 cd .. Går tillbaka en map 
 Nano är en text redigerare.
@@ -31,6 +33,15 @@ apt = kommando för installera externa packs.
 clear = Ta bort hela fönstret.
 ; = Spearerar kommandon
 | = 
+
+Datorer och kyla. 
+
+6 levels of security
+
+RAID = Speglar en hårddisk till andra. 
+
+codealong - youtube. 
+
 
 Powershell
  
