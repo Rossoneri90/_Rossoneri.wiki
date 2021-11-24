@@ -4,15 +4,15 @@ Lösenordspromter ger ingen visuell feedback i Linuxterminalen.
 
 Det är viktigt med stora och små bokstäver i Linux (Casesensitive).
 
-ctrl a, hoopa till början av kommandoraden.
-ctrl e, hoppa till slutet av kommandoraden.
-xtrl w, tar bort ordet före markören.
-ctrl x, avslutar programmet.
-ctrl c, avbryter kommandot
+* ctrl a, hoopa till början av kommandoraden.
+* ctrl e, hoppa till slutet av kommandoraden.
+* xtrl w, tar bort ordet före markören.
+* ctrl x, avslutar programmet.
+* ctrl c, avbryter kommandot
 
-Startade ett nytt fotbollslag. 
+1. 1. 1. * > 1. 1. Startade ett nytt fotbollslag. 
 
-Använda pilar för att orientera sig. 
+ Använda pilar för att orientera sig. 
 cd .. Går tillbaka en map 
 Nano är en text redigerare.
 Vi kan navigera i bash på olika sätt. 
@@ -24,45 +24,43 @@ Flaggor = Instruktioner för kommandot.
 mv = move
 ls = list
 cd = change directory, 
-- man = Manual
+man = Manual
 pwd = Print working directory
 :q! avskuta programmet
 mkdir "mappnamn" = Ny mapp
 drwxr = Anger att det en mapp
-apt = kommando för installera externa packs. 
+apt = kommando för installera externa packs.  
 clear = Ta bort hela fönstret.
-; = Spearerar kommandon
+; = Spearerar kommndon
 | = 
 
-Datorer och kyla. 
+ Datorer och kyla. 
 
-6 levels of security
-
-RAID = Speglar en hårddisk till andra. 
+ levels of security
+ RAID = Speglar en hårddisk till andra. 
 
 codealong - youtube. 
-The Clean Code
+ The Clean Code
 
-Powershell
- 
-Vad är UI
-Vad är GUI
-Vad är CLI
+ Powershell
+ Vad är UI
+ Vad är GUI
+ Vad är CLI
 
-● Systematisk programutveckling
-● BDD (Behaviour Driven Development):
+ ● Systematisk programutveckling
+ ● BDD (Behaviour Driven Development):
 
-● Testdriven utveckling inklusive JUnit
-● Docker som utvecklingsverktyg
-● Modellering med UML
-● Systemdesign och programuppbyggnad
-● Arkitektur och innehåll i Java EE
-● IntelliJ
-● Grundläggande API-utveckling
-● Ramverket Spring
-● GitHub
-● Versionshantering
-● Byggservrar
-● Dataintegration
-● Felhantering
-● Självtestande kod
+ ● Testdriven utveckling inklusive JUnit
+ ● Docker som utvecklingsverktyg
+ ● Modellering med UML
+ ● Systemdesign och programuppbyggnad
+ ● Arkitektur och innehåll i Java EE
+ ● IntelliJ
+ ● Grundläggande API-utveckling
+ ● Ramverket Spring
+ ● GitHub
+ ● Versionshantering
+ ● Byggservrar
+ ● Dataintegration
+ ● Felhantering
+ ● Självtestande kod
