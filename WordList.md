@@ -88,6 +88,16 @@ ps
 grep
 history
 
+Vad är skillnaden på en image och container?
+
+Image: En fil som är packeterad  
+Container: Samma fil som är uppackad och kör, data hämtas från image
+
+Vad är skillnad på WSL och Ubuntu?
+
+WSL Windows subsystem för Linux.
+Ubuntu är ett programm som körs via Linux. 
+
 
  ● Systematisk programutveckling
  ● BDD (Behaviour Driven Development):
