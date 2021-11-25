@@ -10,7 +10,7 @@ Det är viktigt med stora och små bokstäver i Linux (Casesensitive).
 * ctrl x, avslutar programmet.
 * ctrl c, avbryter kommandot
 
-1. 1. 1. * > 1. 1. Startade ett nytt fotbollslag. 
+ Startade ett nytt fotbollslag. 
 
  Använda pilar för att orientera sig. 
 cd .. Går tillbaka en map 
@@ -46,6 +46,48 @@ codealong - youtube.
  Vad är UI
  Vad är GUI
  Vad är CLI
+
+Docker:
+
+image 
+cointainer
+docker ps
+docker images
+docker ps -a
+docker run
+
+Git
+git init
+git add
+git commit
+git satus
+git log
+git merge
+git push
+git pull
+git remote
+
+
+Linux/bash
+
+man
+is
+cd
+cd .. 
+mkdit
+mv
+pwd
+which
+whoam
+id
+nano
+cat
+apt
+top
+ps
+grep
+history
+
 
  ● Systematisk programutveckling
  ● BDD (Behaviour Driven Development):
