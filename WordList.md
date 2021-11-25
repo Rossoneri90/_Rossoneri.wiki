@@ -56,6 +56,16 @@ docker images
 docker ps -a
 docker run
 
+/// 
+docker rmi <namm|id>
+docker run <image>
+docker ps (listar cointainers)
+docker stop <namn|id>
+docker ps -a (listar alla program som finns)
+docker rm <namn|id> (namnet på container)
+
+
+
 Git
 git init
 git add
